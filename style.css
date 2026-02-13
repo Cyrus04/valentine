@@ -1,0 +1,46 @@
+:root{
+  --bg:#fff7fb;
+  --card:#ffffff;
+  --accent:#e83e8c;
+  --muted:#6b6b6b;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter,system-ui,Segoe UI,Arial,Helvetica,sans-serif;
+  background:linear-gradient(180deg,var(--bg),#ffeef6);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.wrap{padding:24px}
+.card{
+  width:360px;
+  max-width:94vw;
+  background:var(--card);
+  padding:28px 22px;
+  border-radius:16px;
+  box-shadow:0 8px 30px rgba(232,62,140,0.12);
+  text-align:center;
+}
+h1{margin:0 0 14px 0;font-size:22px;color:#222}
+.heart{
+  font-size:72px;
+  color:var(--accent);
+  line-height:1;
+  transform-origin:center;
+  animation:heartbeat 1.6s infinite ease-in-out;
+}
+@keyframes heartbeat{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.12)}
+}
+.buttons{margin-top:18px;display:flex;gap:12px;justify-content:center}
+.btn{padding:10px 16px;border-radius:10px;border:2px solid transparent;font-weight:600;cursor:pointer}
+.btn.primary{background:var(--accent);color:white;border-color:rgba(0,0,0,0.03)}
+.btn.ghost{background:transparent;color:var(--muted);border:2px dashed rgba(107,107,107,0.2)}
+.response{margin-top:18px;color:var(--accent);font-weight:700;min-height:28px}
+.small{font-size:13px;color:var(--muted)}
+/* Confetti pieces */
+.confetti{position:fixed;pointer-events:none;right:0;left:0;top:0;bottom:0;overflow:visible}
